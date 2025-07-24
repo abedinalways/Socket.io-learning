@@ -23,7 +23,7 @@
     socket.on('message', (message)=>{
       console.log(`${message}`)
     });
-    socket.emit('new-message','i am from dhaka, bangladesh')
+    socket.emit('new-message','i am from dhaka, bangladesh, and you?')
     socket.on('disconnect', ()=>{
       console.log('disconnect from client')
     })
